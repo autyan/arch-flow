@@ -1,0 +1,35 @@
+{
+  "name": "arch-flow",
+  "version": "0.1.0",
+  "description": "CLI-first project governance system with a tool-agnostic core and adapter outputs for AI tools.",
+  "type": "module",
+  "bin": {
+    "arch-flow": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli/index.ts",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "start": "node dist/cli/index.js"
+  },
+  "keywords": [
+    "cli",
+    "governance",
+    "architecture",
+    "ai"
+  ],
+  "license": "MIT",
+  "packageManager": "pnpm@10.28.1",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.1",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
